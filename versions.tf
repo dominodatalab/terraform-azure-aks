@@ -33,5 +33,3 @@ provider "azurerm" {
     }
   }
 }
-
-provider "azapi" {}
